@@ -130,14 +130,14 @@
 
 .repo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px;
 }
 
 .repo-card {
   display: flex;
   flex-direction: column;
-  border-radius: 22px;
+  border-radius: 18px;
   overflow: hidden;
   background: var(--bg-raised);
   border: 1px solid var(--line);
@@ -149,8 +149,9 @@
 }
 
 .repo-card__image {
-  aspect-ratio: 2 / 1;
-  background: #fff;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
 
@@ -164,25 +165,32 @@
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 22px 22px 20px;
+  padding: 16px 18px 16px;
 }
 
 .repo-card__title {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.02em;
   margin: 0 0 8px;
 }
 
 .repo-card__desc {
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1.5;
   color: var(--muted);
-  margin: 0 0 18px;
+  margin: 0 0 12px;
 }
 
 .repo-card .tags {
-  margin-bottom: 20px;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.repo-card .tags li {
+  font-size: 12px;
+  padding: 4px 10px;
 }
 
 .repo-card__links {
@@ -192,7 +200,7 @@
 }
 
 .repo-card__link {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
@@ -215,14 +223,35 @@
   }
 }
 
+/* keep cards compact: the README intro is clipped to 3 lines */
 .repo-card__summary {
-  font-size: 15px;
+  font-size: 13px;
+  line-height: 1.5;
   color: var(--muted);
-  margin: -8px 0 18px;
+  margin: -4px 0 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .repo-card__points {
-  font-size: 14px;
-  gap: 8px;
-  margin-bottom: 20px;
+  font-size: 13px;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.repo-card__points li {
+  padding-left: 18px;
+}
+
+.repo-card__points li::before {
+  width: 6px;
+  height: 6px;
+}
+
+/* zoom generated mockups so the phone fills the smaller card */
+.repo-card__image img.is-mockup {
+  transform: scale(1.4);
+  transform-origin: 50% 25%;
 }

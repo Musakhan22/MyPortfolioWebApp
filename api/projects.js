@@ -114,7 +114,7 @@ function readReadme(markdown, repo) {
   }
   if (!summary && paragraph.length) summary = plain(paragraph.join(" "));
 
-  // up to 4 bullet points, preferring a "Features" style section
+  // up to 3 bullet points, preferring a "Features" style section
   const listItems = (startIndex) => {
     const items = [];
     for (let i = startIndex; i < lines.length; i++) {
@@ -127,7 +127,7 @@ function readReadme(markdown, repo) {
       } else if (items.length && t) {
         break;
       }
-      if (items.length === 4) break;
+      if (items.length === 3) break;
     }
     return items;
   };
@@ -181,10 +181,8 @@ function toProject(repo, readme) {
     homepage: repo.homepage || "",
     stars: repo.stargazers_count,
     updatedAt: repo.pushed_at,
-    // the README's first screenshot, or else GitHub's own preview card for the repo
-    image:
-      info.image ||
-      `https://opengraph.githubassets.com/${encodeURIComponent(repo.pushed_at)}/${GITHUB_USER}/${repo.name}`,
+    // the README's first screenshot; when empty the site draws a phone mockup instead
+    image: info.image,
   };
 }
 
