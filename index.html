@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="css/navbar.css" />
     <link rel="stylesheet" href="css/featured.css" />
     <script src="js/main.js" defer></script>
+    <script src="js/github-projects.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -292,6 +293,27 @@
               </div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <!-- My work: projects loaded from GitHub by js/github-projects.js.
+           Any public repo with the "portfolio" topic shows up here. -->
+      <section class="github-projects" id="more-projects" hidden>
+        <div class="container">
+          <h2 class="section-title">My work</h2>
+          <p class="section-subtitle">
+            My latest work, pulled straight from my GitHub.
+          </p>
+          <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
+          <a
+            class="btn btn-ghost github-projects__all"
+            href="https://github.com/Musakhan22"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-github"></i>
+            See all on GitHub
+          </a>
         </div>
       </section>
 

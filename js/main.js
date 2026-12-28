@@ -24,6 +24,8 @@ if ("IntersectionObserver" in window) {
     { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
   );
   revealItems.forEach((item) => observer.observe(item));
+  // used by github-projects.js for cards added after the page loads
+  window.observeReveal = (item) => observer.observe(item);
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
