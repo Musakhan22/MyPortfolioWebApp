@@ -3,15 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Moosa Khan | Mobile App Developer</title>
+    <title>Moosa Khan | Mobile App Engineer</title>
     <meta
       name="description"
-      content="Moosa Khan builds beautiful, functional, high-performance mobile apps with React Native."
+      content="Moosa Khan is a mobile app engineer building iOS and Android apps with React Native and Flutter."
     />
+    <meta name="theme-color" content="#0f1428" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link
@@ -22,106 +23,123 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/navbar.css" />
     <link rel="stylesheet" href="css/featured.css" />
+    <script src="js/main.js" defer></script>
   </head>
   <body>
-    <header class="Portfolio">
+    <header class="site-header">
       <div class="header-content">
         <a href="index.html" class="logo">Moosa Khan</a>
 
         <nav class="nav-inner" aria-label="Main">
           <ul>
             <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
-        <div class="socials-container">
-          <a
-            href="https://github.com/Musakhan22"
-            target="_blank"
-            rel="noopener"
-            aria-label="GitHub"
-          >
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a href="contact.html" class="btn-primary">Get in Touch</a>
-        </div>
+        <a href="contact.html" class="btn-primary">Get in touch</a>
       </div>
     </header>
 
     <main>
+      <!-- Hero -->
       <section class="hero">
-        <div class="image-container">
-          <img
-            class="profile-image"
-            src="assets/images/MOOSA-IMG-PROF.jpg"
-            alt="Portrait of Moosa Khan"
-          />
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <div class="hero__intro">
+              <img
+                class="hero__avatar"
+                src="assets/images/MOOSA-IMG-PROF.jpg"
+                alt="Portrait of Moosa Khan"
+              />
+              <div>
+                <p class="hero__name">Moosa Khan</p>
+                <p class="status-pill">
+                  <span class="status-dot"></span>
+                  Available for projects
+                </p>
+              </div>
+            </div>
+
+            <h1 class="hero-title">Mobile App Engineer</h1>
+
+            <p class="hero-tagline">
+              I build iOS and Android apps with React Native and Flutter, with
+              pixel-perfect UI and clean code. Right now I'm also learning full
+              stack development with AI.
+            </p>
+
+            <div class="btn-container">
+              <a href="#projects" class="btn btn-view">
+                View my work
+                <i class="fa-solid fa-arrow-down"></i>
+              </a>
+              <a
+                href="assets/cv/moosa-khan-cv.pdf"
+                class="btn btn-ghost"
+                download
+              >
+                Download CV
+                <i class="fa-solid fa-download"></i>
+              </a>
+            </div>
+
+            <div class="social-icons">
+              <a
+                href="https://github.com/Musakhan22"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/moosa-khan-mobile-app-engineer"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__phones" aria-hidden="true">
+            <img
+              class="phone phone--left"
+              src="assets/images/projects/phone-tvet.svg"
+              alt=""
+            />
+            <img
+              class="phone phone--right"
+              src="assets/images/projects/phone-redemption.svg"
+              alt=""
+            />
+            <img
+              class="phone phone--center"
+              src="assets/images/projects/phone-cashii.svg"
+              alt=""
+            />
+          </div>
         </div>
-        <span class="status-pill">
-          <span class="status-dot"></span>
-          AVAILABLE FOR PROJECTS
-        </span>
-        <h1 class="hero-title">Hi, I'm Moosa Khan</h1>
-        <p class="hero-tagline">
-          I build beautiful, functional, and high-performance apps. Passionate
-          about Pixel-Perfect UI and clean code.
-        </p>
       </section>
 
-      <section class="buttons-container">
-        <div class="btn-container">
-          <a href="#projects" id="view-work-btn" class="btn btn-view">
-            View My Work
-            <i class="fa-solid fa-arrow-right" id="forward-icon"></i>
-          </a>
-
-          <a
-            href="assets/cv/moosa-khan-cv.pdf"
-            id="download-cv-btn"
-            class="btn btn-contact"
-            download
-          >
-            Download CV
-            <i class="fa-solid fa-download" id="download-icon"></i>
-          </a>
-        </div>
-      </section>
-
-      <div class="social-icons">
-        <a
-          href="https://github.com/Musakhan22"
-          target="_blank"
-          rel="noopener"
-          aria-label="GitHub"
-        >
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a
-          href="https://www.linkedin.com/in/moosa-khan-mobile-app-engineer"
-          target="_blank" rel="noopener" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-      </div>
-
+      <!-- About -->
       <section class="about" id="about">
         <div class="container about__inner">
-          <div class="about__text">
-            <h2 class="section-title">About Me</h2>
+          <h2 class="section-title">About me</h2>
+          <div class="about__body">
             <p>
-              I'm a mobile app developer with over 3 years of experience
-              building and maintaining cross-platform apps with React Native
-              and Flutter. I focus on clean architecture, performance, and
-              seamless user experiences on both iOS and Android.
+              I've spent over 3 years building and maintaining cross-platform
+              apps. I care about clean architecture, fast screens, and the
+              small details that make an app feel right in your hand.
             </p>
             <p>
-              Since 2023 I've worked at OptimusFox, shipping apps with API
-              integrations, third-party SDKs and responsive UI, from a student
-              portal to Web3 wallets and a loyalty rewards platform.
+              My work covers education, Web3 wallets, and loyalty rewards:
+              API integrations, third-party SDKs, state management, and
+              responsive layouts tuned for both iOS and Android.
             </p>
-          </div>
-          <div class="about__skills">
-            <h3 class="about__heading">Tools I work with</h3>
             <ul class="tags">
               <li>React Native</li>
               <li>Flutter</li>
@@ -137,68 +155,157 @@
         </div>
       </section>
 
+      <!-- Experience -->
+      <section class="experience" id="experience">
+        <div class="container">
+          <h2 class="section-title">Experience</h2>
+          <ol class="timeline">
+            <li class="timeline__item timeline__item--now reveal">
+              <p class="timeline__date">Now</p>
+              <div>
+                <h3 class="timeline__role">Learning full stack development with AI</h3>
+                <p class="timeline__desc">
+                  Building on my mobile work with back-end and web skills, and
+                  using AI tools to design, write, and ship complete products.
+                </p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <p class="timeline__date">Jan 2023 to present</p>
+              <div>
+                <h3 class="timeline__role">
+                  Flutter &amp; React Native Developer
+                  <span class="timeline__org">OptimusFox</span>
+                </h3>
+                <p class="timeline__desc">
+                  Build and maintain cross-platform mobile apps with API
+                  integration, third-party SDKs, state management, and
+                  responsive UI.
+                </p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <p class="timeline__date">2018 to 2022</p>
+              <div>
+                <h3 class="timeline__role">
+                  BS Computer Science
+                  <span class="timeline__org">NFC IET</span>
+                </h3>
+                <p class="timeline__desc">
+                  Bachelor of Science in Computer Science.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Projects -->
       <section class="featured-projects" id="projects">
         <div class="container">
-          <h2 class="section-title">Featured Projects</h2>
+          <h2 class="section-title">Featured projects</h2>
           <p class="section-subtitle">
-            A selection of my favorite projects where I've used Pixel-Perfect
-            UI and completely integrated mobile Apps.
+            A few of the apps I've built for education, Web3, and loyalty rewards.
           </p>
 
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-card__image">
-                <!-- <img src="assets/images/projects/tvet.png" alt="TVET MIS Student Portal screens" /> -->
-                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          <div class="projects-list">
+            <article class="project reveal">
+              <div class="project__image">
+                <img
+                  src="assets/images/projects/tvet.svg"
+                  alt="TVET MIS Student Portal app screens"
+                  loading="lazy"
+                />
               </div>
-              <h3 class="project-card__title">TVET MIS Student Portal</h3>
-              <p class="project-card__desc">
-                A mobile application for students to access their academic
-                information, including grades, attendance, and online courses.
-              </p>
-              <ul class="tags">
-                <li>React Native</li>
-                <li>Redux</li>
-                <li>Node.js</li>
-                <li>CSS</li>
-              </ul>
+              <div class="project__body">
+                <h3 class="project__title">TVET MIS Student Portal</h3>
+                <p class="project__desc">
+                  A mobile portal where students enroll in courses and check
+                  their grades, attendance, and online classes.
+                </p>
+                <ul class="project__points">
+                  <li>Built the full course enrollment and management flow</li>
+                  <li>Managed app state with Redux</li>
+                  <li>Responsive layouts tuned for iOS and Android</li>
+                </ul>
+                <ul class="tags">
+                  <li>React Native</li>
+                  <li>Redux</li>
+                  <li>Node.js</li>
+                </ul>
+              </div>
             </article>
-            <article class="project-card">
-              <div class="project-card__image">
-                <!-- <img src="assets/images/projects/cashii.png" alt="Cashii Web3 Wallet screens" /> -->
-                <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+
+            <article class="project reveal">
+              <div class="project__image">
+                <img
+                  src="assets/images/projects/cashii.svg"
+                  alt="Cashii Web3 Wallet app screens"
+                  loading="lazy"
+                />
               </div>
-              <h3 class="project-card__title">Cashii Web3 Wallet</h3>
-              <p class="project-card__desc">
-                A mobile application for users to manage their cryptocurrency
-                assets, including sending, receiving, and tracking
-                transactions.
-              </p>
-              <ul class="tags">
-                <li>React Native</li>
-                <li>Redux</li>
-                <li>Web3</li>
-                <li>CSS</li>
-              </ul>
+              <div class="project__body">
+                <h3 class="project__title">Cashii Web3 Wallet</h3>
+                <p class="project__desc">
+                  A crypto wallet for sending, receiving, and tracking digital
+                  assets, with a secure onboarding flow.
+                </p>
+                <ul class="project__points">
+                  <li>Designed the onboarding and wallet dashboard UI</li>
+                  <li>Real-time balances and transactions over REST APIs</li>
+                  <li>Built in both React Native and Flutter</li>
+                </ul>
+                <ul class="tags">
+                  <li>React Native</li>
+                  <li>Flutter</li>
+                  <li>Redux Toolkit</li>
+                  <li>Provider</li>
+                  <li>Web3</li>
+                </ul>
+              </div>
             </article>
-            <article class="project-card">
-              <div class="project-card__image">
-                <!-- <img src="assets/images/projects/redemption.png" alt="Redemption app screens" /> -->
-                <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+
+            <article class="project reveal">
+              <div class="project__image">
+                <img
+                  src="assets/images/projects/redemption.svg"
+                  alt="Redemption rewards app screens"
+                  loading="lazy"
+                />
               </div>
-              <h3 class="project-card__title">Redemption</h3>
-              <p class="project-card__desc">
-                A mobile application for users to book events using custom web3
-                token.
-              </p>
-              <ul class="tags">
-                <li>React Native</li>
-                <li>Redux</li>
-                <li>Web3</li>
-                <li>CSS</li>
-              </ul>
+              <div class="project__body">
+                <h3 class="project__title">Redemption</h3>
+                <p class="project__desc">
+                  A loyalty rewards app where users scan QR codes, earn tokens,
+                  and redeem them for events and products.
+                </p>
+                <ul class="project__points">
+                  <li>QR code scanning, onboarding, and reward tracking</li>
+                  <li>Brand dashboard with reward schemes and analytics</li>
+                  <li>Real-time notifications for users and brands</li>
+                </ul>
+                <ul class="tags">
+                  <li>React Native</li>
+                  <li>Redux</li>
+                  <li>Web3</li>
+                </ul>
+              </div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <!-- Call to action -->
+      <section class="cta">
+        <div class="container">
+        <div class="cta__inner reveal">
+          <h2 class="cta__title">Have an app in mind?</h2>
+          <p class="cta__text">
+            I'm open to remote roles and freelance projects. Tell me what
+            you're building.
+          </p>
+          <a href="contact.html" class="btn btn-view">Get in touch</a>
+        </div>
         </div>
       </section>
     </main>
@@ -209,7 +316,7 @@
           <span class="status-dot"></span>
           Available for remote work and freelance projects
         </span>
-        <span class="footer__copy">© 2026 Moosa Khan.</span>
+        <span class="footer__copy">© 2026 Moosa Khan</span>
       </div>
     </footer>
   </body>
