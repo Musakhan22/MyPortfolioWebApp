@@ -1,4 +1,4 @@
-// Fills the "More from GitHub" section with every public repo tagged "portfolio".
+// Fills the "My work" section with every public repo tagged "portfolio".
 // On the live site it asks /api/projects (cached by Vercel); when the page is opened
 // as a local file it asks GitHub directly instead.
 
@@ -31,6 +31,8 @@
       .map((repo) => ({
         title: repo.name.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
         description: repo.description || "",
+        summary: "",
+        features: [],
         tags: [repo.language, ...(repo.topics || []).filter((t) => t !== TOPIC)].filter(Boolean).slice(0, 6),
         url: repo.html_url,
         homepage: repo.homepage || "",
@@ -80,6 +82,14 @@
     const body = el("div", "repo-card__body");
     body.append(el("h3", "repo-card__title", project.title));
     if (project.description) body.append(el("p", "repo-card__desc", project.description));
+    if (project.summary) body.append(el("p", "repo-card__summary", project.summary));
+
+    // key features read from the repo's README
+    if (project.features && project.features.length) {
+      const points = el("ul", "project__points repo-card__points");
+      project.features.forEach((feature) => points.append(el("li", "", feature)));
+      body.append(points);
+    }
 
     if (project.tags.length) {
       const tags = el("ul", "tags");

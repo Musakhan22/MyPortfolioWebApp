@@ -214,3 +214,15 @@
     grid-template-columns: 1fr;
   }
 }
+
+.repo-card__summary {
+  font-size: 15px;
+  color: var(--muted);
+  margin: -8px 0 18px;
+}
+
+.repo-card__points {
+  font-size: 14px;
+  gap: 8px;
+  margin-bottom: 20px;
+}
