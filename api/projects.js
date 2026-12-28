@@ -8,6 +8,10 @@
 const GITHUB_USER = "Musakhan22";
 const TOPIC = "portfolio";
 
+// This site's own repo always links to the live site, whatever its GitHub Website field says.
+const SITE_REPO = "myportfoliowebapp";
+const SITE_URL = "https://moosakhan-dev.vercel.app";
+
 // "my-cool_app" -> "My Cool App"; names that already have capitals keep them.
 function prettyName(name) {
   const spaced = name
@@ -178,7 +182,7 @@ function toProject(repo, readme) {
     features: info.features,
     tags,
     url: repo.html_url,
-    homepage: repo.homepage || "",
+    homepage: repo.name.toLowerCase() === SITE_REPO ? SITE_URL : repo.homepage || "",
     stars: repo.stargazers_count,
     updatedAt: repo.pushed_at,
     // the README's first screenshot; when empty the site draws a phone mockup instead

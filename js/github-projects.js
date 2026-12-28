@@ -35,7 +35,11 @@
         features: [],
         tags: [repo.language, ...(repo.topics || []).filter((t) => t !== TOPIC)].filter(Boolean).slice(0, 6),
         url: repo.html_url,
-        homepage: repo.homepage || "",
+        // this site's own repo always points at the live site
+        homepage:
+          repo.name.toLowerCase() === "myportfoliowebapp"
+            ? "https://moosakhan-dev.vercel.app"
+            : repo.homepage || "",
         image: "",
       }));
   }
